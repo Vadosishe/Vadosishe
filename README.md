@@ -12,7 +12,6 @@ I design resilient containerized backends, event-driven webhook pipelines, and e
 ![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=flat-square&logo=hubspot&logoColor=white)
 ![Bitrix24](https://img.shields.io/badge/Bitrix24-2FC6F6?style=flat-square&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![Make](https://img.shields.io/badge/Make-6D00CC?style=flat-square&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 
 **Backend & Languages**  
@@ -26,7 +25,6 @@ I design resilient containerized backends, event-driven webhook pipelines, and e
 **Data & Infrastructure**  
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
@@ -47,15 +45,15 @@ I design resilient containerized backends, event-driven webhook pipelines, and e
 | [**qr-scanner**](https://github.com/Vadosishe/qr-scanner) | Offline-first event QR check-in web app (30+ RPS) with SQLite sync queue, n8n webhooks, and zero external CDNs | `Node.js` · `Express` · `SQLite` · `Docker` |
 | [**cupidsbot**](https://github.com/Vadosishe/cupidsbot) | AI-powered Telegram profile audit bot with FastAPI admin panel, RQ workers, n8n workflow, and 3-page WeasyPrint PDF reports | `Python` · `aiogram` · `FastAPI` · `Redis` · `n8n` |
 | [**hubspot-user-imitator**](https://github.com/Vadosishe/hubspot-user-imitator) | Playwright-based HubSpot CRM user behavior & load simulator with Tkinter GUI, scheduler, and macro recorder | `Python` · `Playwright` · `Tkinter` |
-| [**injector_the_game**](https://github.com/Vadosishe/injector_the_game) | Retro memory-hacking sandbox game featuring a virtual memory scanner, custom mini-Python VM, and anti-cheat engine | `Godot 4` · `GDScript` · `GUT` |
+| [**injector_the_game**](https://github.com/Vadosishe/injector_the_game) | Work in progress: retro memory-hacking sandbox concept (design docs, project skeleton, GUT test setup) | `Godot 4` · `GDScript` |
 
 ---
 
-### Enterprise Architecture Highlights
+### Commercial Experience (NDA)
 
-- **Cross-Portal CRM Migration Tooling:** Automated migration of complex CRM reports, dashboards, and AST formulas across portals with intelligent pipeline, stage, owner, and property remapping.
-- **Self-Hosted Docker & Proxy Infrastructure:** Production deployments behind Nginx Proxy Manager / TLS reverse proxies with isolated networks, Redis-backed queues, and automated CI/CD.
-- **High-Reliability Webhook & AI Agent Pipelines:** Fault-tolerant n8n workflows and custom middleware bridging CRMs, LLM providers, messaging channels, and internal databases.
+- **Cross-Portal CRM Migration Tooling:** Tooling to migrate CRM reports, dashboards, and formulas between HubSpot portals with automatic remapping of pipelines, stages, owners, and properties.
+- **Self-Hosted Docker & Proxy Infrastructure:** Self-hosted Docker infrastructure behind reverse proxies with Redis-backed queues and CI/CD deploys.
+- **Webhook & AI Agent Pipelines:** n8n workflows and custom middleware connecting CRMs, LLM APIs, messengers, and internal databases.
 
 ---
 
