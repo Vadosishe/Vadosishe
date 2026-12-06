@@ -1,34 +1,65 @@
-<h1 align="left">Hi there, I'm Vladislav 👋</a> </h1>
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=008000&vCenter=true&multiline=true&width=500&lines=%F0%9F%90%8DBeginner+python+developer+from+Russia%F0%9F%90%8D" alt="Typing SVG" /></a>
+# Vlad Subbotin
 
-- 🌱 I’m currently learning **ML, CV, python, C#**
+**Solutions Architect & Automation Lead**
 
-- 📫 How to reach me **Vladsubbotin35@gmail.com**
+I design resilient containerized backends, event-driven webhook pipelines, and end-to-end **n8n** & **AI/LLM** automations, with deep specialization in **HubSpot** and **Bitrix24** CRM integrations.
 
-- 🌍 I speak Russian (native), English (B1)
+---
 
-[![codewars](https://www.codewars.com/users/Vadosishe/badges/small)](https://www.codewars.com/users/Vadosishe)  
+### Tech Stack
 
-### Connect with me:
-<p align="left">
-<a href="https://t.me/vlvdvlvd" target="blank"><img align="center" src="https://raw.githubusercontent.com/daniilshat/daniilshat/2d7eafe5250314b3d422c86b35de062e0f1f5178/icons/Telegram.svg" alt="vlvdvlvd_telegram" height="40" width="40" /></a>
-<a href="https://vk.com/vladsubbotin99" target="blank"><img align="center" src="https://raw.githubusercontent.com/daniilshat/daniilshat/2d7eafe5250314b3d422c86b35de062e0f1f5178/icons/vk.svg" alt="vladsubbotin99_vk" height="40" width="40" /></a>
- 
-### Languages:
-<p align="left"> 
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/daniilshat/daniilshat/2d7eafe5250314b3d422c86b35de062e0f1f5178/icons/python.svg" alt="python" width="40" height="40"/> </a> 
-<a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> 
-<a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> 
- <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> 
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> 
+**CRM & Automation**  
+![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=flat-square&logo=hubspot&logoColor=white)
+![Bitrix24](https://img.shields.io/badge/Bitrix24-2FC6F6?style=flat-square&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Make](https://img.shields.io/badge/Make-6D00CC?style=flat-square&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 
-### Tools:
-<p align="left"> 
-<a href="https://www.jetbrains.com/pycharm/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/daniilshat/daniilshat/2583381c09497c680369e95dce7e029d93484d94/icons/PyCharm.svg" alt="git" width="40" height="40"/> </a> 
-<a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> 
-<a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> 
-<a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> 
-<a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> 
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/daniilshat/daniilshat/2d7eafe5250314b3d422c86b35de062e0f1f5178/icons/git.svg" alt="git" width="40" height="40"/> </a> 
+**Backend & Languages**  
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![aiogram](https://img.shields.io/badge/aiogram-26A5E4?style=flat-square&logo=telegram&logoColor=white)
 
-</p>
+**Data & Infrastructure**  
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+**AI & Document Pipelines**  
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white)
+![WeasyPrint](https://img.shields.io/badge/WeasyPrint-PDF%20Engine-4B5563?style=flat-square)
+
+---
+
+### Featured Open-Source Projects
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| [**bitrix-property-subscription**](https://github.com/Vadosishe/bitrix-property-subscription) | Multi-tenant Bitrix24 webhook engine with 5s Redis debounce queue, OAuth 2.0 refresh, and field-level `old -> new` diffing | `Node.js` · `Fastify` · `Redis` · `PostgreSQL` |
+| [**qr-scanner**](https://github.com/Vadosishe/qr-scanner) | Offline-first event QR check-in web app (30+ RPS) with SQLite sync queue, n8n webhooks, and zero external CDNs | `Node.js` · `Express` · `SQLite` · `Docker` |
+| [**cupidsbot**](https://github.com/Vadosishe/cupidsbot) | AI-powered Telegram profile audit bot with FastAPI admin panel, RQ workers, n8n workflow, and 3-page WeasyPrint PDF reports | `Python` · `aiogram` · `FastAPI` · `Redis` · `n8n` |
+| [**hubspot-user-imitator**](https://github.com/Vadosishe/hubspot-user-imitator) | Playwright-based HubSpot CRM user behavior & load simulator with Tkinter GUI, scheduler, and macro recorder | `Python` · `Playwright` · `Tkinter` |
+| [**injector_the_game**](https://github.com/Vadosishe/injector_the_game) | Retro memory-hacking sandbox game featuring a virtual memory scanner, custom mini-Python VM, and anti-cheat engine | `Godot 4` · `GDScript` · `GUT` |
+
+---
+
+### Enterprise Architecture Highlights
+
+- **Cross-Portal CRM Migration Tooling:** Automated migration of complex CRM reports, dashboards, and AST formulas across portals with intelligent pipeline, stage, owner, and property remapping.
+- **Self-Hosted Docker & Proxy Infrastructure:** Production deployments behind Nginx Proxy Manager / TLS reverse proxies with isolated networks, Redis-backed queues, and automated CI/CD.
+- **High-Reliability Webhook & AI Agent Pipelines:** Fault-tolerant n8n workflows and custom middleware bridging CRMs, LLM providers, messaging channels, and internal databases.
+
+---
+
+### Contact
+
+- **Telegram:** [@vlvdvlvd](https://t.me/vlvdvlvd)
+- **Email:** [vladsubbotin35@gmail.com](mailto:vladsubbotin35@gmail.com)
